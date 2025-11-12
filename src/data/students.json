@@ -1,0 +1,5 @@
+[
+  { "name": "John", "age": 20, "grade": "A", "total_marks": 450 },
+  { "name": "Emma", "age": 22, "grade": "B", "total_marks": 400 },
+  { "name": "David", "age": 21, "grade": "A+", "total_marks": 480 }
+]
